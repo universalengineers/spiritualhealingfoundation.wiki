@@ -1,6 +1,7 @@
 [SPIRITUAL HARMONISATION OF PLACES](https://www.spiritualhealingfoundation.in/) 
 
               Have you ever walked into a room and for seemingly no reason felt uncomfortable, awkward or creeped out ??? 
+
 This is because of the[ negative energy](http://www.spiritualhealingfoundation.in/) that exists in that room.
 You may find yourself in spaces ( Office or Home ) where the energy is vibrating at a very low level and is consequently not consistent with your own vibrations .
 
