@@ -1,6 +1,6 @@
 Corporate Training Courses
 
-         We provide [Corporate Training Courses](https://www.spiritualhealingfoundation.in/) , to Upgrade Spiritual Knowledge & Soft Skills , so as to further manage  [Financial Issues](https://www.spiritualhealingfoundation.in/) & [develop Physical & Mental Health](https://www.spiritualhealingfoundation.in/) , Better Life .
+       We provide [Corporate Training Courses](https://www.spiritualhealingfoundation.in/) , to Upgrade Spiritual Knowledge & Soft Skills , so as to further manage  [Financial Issues](https://www.spiritualhealingfoundation.in/) & [develop Physical & Mental Health (https://www.spiritualhealingfoundation.in/) , Better Life .
 
 Why do you think this is necessary ?
 
@@ -20,7 +20,6 @@ We provide Soft Skills & Training on various Spiritual Subjects like :
 [* Spiritual Healing ](https://www.spiritualhealingfoundation.in/blog)etc…….
 
 We provide training as per below packages:
-
 # One Day Course : Course offered on a Specific Topic , for a full day , duration : 4 to 6 hrs.
 # Weekly Course : Course offered on Set of selected Topics , for a full week , duration : 1 hr
 # Regular Course : Course offered on various Topics per day , every week  for entire year ,duration : 1 hr
